@@ -69,3 +69,11 @@ build/test-results/
 
 # Windows thumbnails/cache
 Thumbs.db
+
+build.gradlew
+gradlew
+gradlew.bat
+.gradle/
+.idea/
+.vscode/
+gradle/
